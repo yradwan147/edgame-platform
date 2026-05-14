@@ -37,3 +37,7 @@ venv/
 
 # Misc local work artifacts
 reports/progress-report.zip
+
+# Python build artifacts
+__pycache__/
+*.pyc

@@ -1,0 +1,34 @@
+EdGame — Public Code & Design Repository
+=========================================
+
+TIE 204, Item 4 — Code & Design Repository Link
+Submitted by: Yousef Radwan
+Date: 14 May 2026
+
+GitHub URL:
+https://github.com/yradwan147/edgame-platform
+
+License: MIT
+Branch: master
+Initial release commit: "Initial release — EdGame platform v1.0"
+
+Contents:
+- 5 KAPLAY.js v3001 browser games (Pulse Realms, Concept Cascade,
+  Knowledge Quest, Lab Explorer, Survival Equation), each with debug and
+  bot modes
+- Next.js 14 teacher dashboard + SurrealDB schema and migrations
+- 90,593-row sample telemetry dataset across all 5 games (CSV)
+- Architecture decision records, ECD assessment models, deployment guides
+- 38-page business plan DOCX, 5-year financial model spreadsheet, 12 figures
+- 5 promo videos (~30-45 s each), one per game
+- TIE 251 specification and TIE 204 implementation-details documents
+- Railway one-click Docker deploy (Dockerfile + serve.json + index.html)
+
+Repo tour: see README.md at the root of the repository.
+Architecture: see docs/adr/001-phase1-architecture.md.
+Living overview: EdGame_Living_Document.docx.
+
+The full development history (including coursework iterations and
+adversary-review rounds) is preserved in the original private/working repo
+at github.com/yradwan147/EdGame. This public repo contains a single
+"Initial release" commit of the curated, course-submission-ready snapshot.

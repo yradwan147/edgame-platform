@@ -1,5 +1,66 @@
 # EdGame Worklog
 
+## 2026-05-14 — Final-submission deliverables + public repo
+
+Shipped the three KAUST course-submission deliverables (TIE 251 Item 1,
+TIE 204 Items 3 + 4) and published a clean public mirror of the codebase
+at github.com/yradwan147/edgame-platform.
+
+### Deliverables
+- `final_deliverables/TIE251_Specification_and_Requirements.docx` (46 KB,
+  165 paragraphs, 5 tables, ~2,500 words) — polished final version of the
+  v1.0 spec. Cover + 10 sections (project idea / problem / objectives /
+  target users / system scope / functional + non-functional requirements /
+  assumptions / constraints / expected outcomes) + Appendix A (Glossary)
+  and Appendix B (Document History). Stale numbers refreshed: 5 games
+  shipped, 90,593 events, KAPLAY (not Phaser), SurrealDB (not Supabase).
+- `final_deliverables/TIE204_Implementation_Details.docx` (1.3 MB,
+  273 paragraphs, 9 tables, 5 inline figures, ~3,980 words) — new
+  technical deep-dive following the course-provided TOC: project
+  overview / system architecture / tools and technologies / frontend
+  implementation (Hardware section adapted to software-only) / software
+  implementation / data design / APIs and interfaces / algorithms and
+  logic / implementation progress / limitations + future work /
+  references / appendices. Includes a SurrealQL schema excerpt, xAPI
+  event examples, BKT pseudocode, persona library, and a Gantt-style
+  implementation-progress grid.
+- `final_deliverables/REPO_LINK.txt` — one-page TIE 204 Item 4 submission
+  pointing at the new public repo.
+
+### New public repo: github.com/yradwan147/edgame-platform
+- 48 MB staging at /tmp/edgame-platform → 76 MB after clone (with .git);
+  single fresh `Initial release` commit (no preserved history).
+- README.md (~250 lines) rewritten as a canonical entry point: badges,
+  5-game table, 3 quick-start paths (Railway / local serve / Docker),
+  annotated repo tour, ECD-in-30-seconds, sample telemetry tables,
+  promo videos, ASCII architecture diagram, BibTeX citation, MIT license.
+- LICENSE: MIT, attributed to Yousef Radwan and the TIE Venture Team.
+- 10 topic tags applied: edtech / game-based-learning /
+  stealth-assessment / kaplay / ecd / education-analytics / kaust / k12 /
+  typescript / nextjs.
+- Excluded: TIE204Assignments/, TIE212/, TIE251CCS_Assignments/,
+  KaplayRepo/, PulseRealms/ (standalone duplicate — sprites
+  dereferenced into apps/games/pulse-realms/public/characters/ as real
+  files), node_modules/, .next/, build outputs.
+- Verification: fresh clone has all 5 games, the Dockerfile/serve.json
+  one-click deploy stack, the 90k-event sample CSVs, the business plan
+  DOCX + financial model + 12 figures, the 5 promo MP4s, and the two
+  course-submission documents. `git ls-files` shows no leaked
+  coursework folders.
+
+### Tools (new)
+- `tools/final-submission/docx_helpers.py` — shared DOCX helpers
+  extracted from `tools/business-plan/generate_plan.py` (H1/H2/H3/P/
+  BULLET/CODE/TABLE/FIGURE/PAGE_BREAK + page-number footer + citation
+  registry); matches business-plan typography (navy + helvetica).
+- `tools/final-submission/generate_spec_doc.py` — builds the TIE 251 spec
+  DOCX from `docs_markdown/spec-v1.0.md` with light content refresh.
+- `tools/final-submission/impl_figures.py` — 5 architecture diagrams at
+  300 DPI (system architecture, telemetry flow, ECD model, BKT
+  thresholds, implementation progress grid).
+- `tools/final-submission/generate_implementation_doc.py` — builds the
+  TIE 204 implementation-details DOCX with embedded figures.
+
 ## 2026-05-13 — Business plan (investor-ready DOCX + adversary review)
 
 Built a complete 30+ page investor-ready business plan as a single
