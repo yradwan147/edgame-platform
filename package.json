@@ -1,0 +1,20 @@
+{
+  "name": "edgame",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "start": "node node_modules/serve/build/main.js -l tcp://0.0.0.0:${PORT:-8080} .",
+    "serve:games": "node node_modules/serve/build/main.js -l 8899 ."
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.0"
+  },
+  "packageManager": "pnpm@10.12.4"
+}
